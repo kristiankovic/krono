@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">krono</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_historial">Historial</string>
+    <string name="nav_perfil">Perfil</string>
+    <string name="top_bar_title_default">Horas Sociales</string>
+    <string name="top_bar_subtitle_default">Tu progreso actual</string>
+    <string name="title_inicio">Inicio</string>
+    <string name="subtitle_inicio">Bienvenido de nuevo</string>
+    <string name="title_historial">Historial</string>
+    <string name="subtitle_historial">Tus actividades pasadas</string>
+    <string name="title_perfil">Mi Perfil</string>
+    <string name="subtitle_perfil">Configuración de cuenta</string>
+</resources>
